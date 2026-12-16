@@ -1,0 +1,9 @@
+{
+  "name": "kasref",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Runs the original Khan/KAS as the reference implementation for the Go port",
+  "dependencies": {
+    "underscore": "1.4.4"
+  }
+}

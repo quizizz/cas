@@ -1,0 +1,667 @@
+{"kind":"equation","seed":0,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2654435761,"args":[{"value":"2x"},{"math":{"latex":["x+x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1013904226,"args":[{"value":"x^2-1"},{"math":{"latex":["(x-1)(x+1)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3668339987,"args":[{"value":"x^2-1"},{"math":{"latex":["(x-1)(x+2)"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2027808452,"args":[{"value":"\\frac{1}{2}"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":387276917,"args":[{"value":"1\\frac{1}{2}"},{"math":{"latex":["1.5"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3041712678,"args":[{"value":"2\\frac{3}{4}"},{"math":{"latex":["\\frac{11}{4}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1401181143,"args":[{"value":"1\\dfrac{1}{2}"},{"math":{"latex":["\\frac{3}{2}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4055616904,"args":[{"value":"12\\frac{1}{2}x"},{"math":{"latex":["12.5x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2415085369,"args":[{"value":"3\\frac{x+1}{2}"},{"math":{"latex":["3+\\frac{x+1}{2}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":774553834,"args":[{"value":"3\\frac{x^{2}}{2}"},{"math":{"latex":["3+\\frac{x^2}{2}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3428989595,"args":[{"value":"x=2"},{"math":{"latex":["2=x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1788458060,"args":[{"value":"x=2"},{"math":{"latex":["x=3"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":147926525,"args":[{"value":"y=2x+1"},{"math":{"latex":["2x-y=-1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2802362286,"args":[{"value":"y=2x+1"},{"math":{"latex":["y=2x-1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1161830751,"args":[{"value":"y<2x"},{"math":{"latex":["2x>y"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3816266512,"args":[{"value":"y<2x"},{"math":{"latex":["y>2x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2175734977,"args":[{"value":"x\\le 3"},{"math":{"latex":["3\\ge x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":535203442,"args":[{"value":"x\\leq3"},{"math":{"latex":["x<3"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3189639203,"args":[{"value":"\\sqrt{x^2}"},{"math":{"latex":["x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1549107668,"args":[{"value":"\\sqrt{x^2}"},{"math":{"latex":["|x|"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4203543429,"args":[{"value":"\\sin^2 x+\\cos^2 x"},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2563011894,"args":[{"value":"\\ln e"},{"math":{"latex":["1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":922480359,"args":[{"value":"e^{\\ln x}"},{"math":{"latex":["x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3576916120,"args":[{"value":"\\pi"},{"math":{"latex":["3.14"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1936384585,"args":[{"value":"\\pi"},{"math":{"latex":["3.141592653589793"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":295853050,"args":[{"value":"x"},{"math":{"latex":["X"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2950288811,"args":[{"value":"x"},{"math":{"latex":["y"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1309757276,"args":[{"value":""},{"math":{"latex":[""]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3964193037,"args":[{"value":"x"},{"math":{"latex":[""]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2323661502,"args":[{"value":""},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":683129967,"args":[{"value":"x+"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3337565728,"args":[{"value":"x"},{"math":{"latex":["x+"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'getVars')"]}
+{"kind":"equation","seed":1697034193,"args":[{"value":"\\frac{x}{0}"},{"math":{"latex":["\\frac{x}{0}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":56502658,"args":[{"value":"2^{10}"},{"math":{"latex":["1024"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2710938419,"args":[{"value":"\\sqrt[3]{27}"},{"math":{"latex":["3"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1070406884,"args":[{"value":"\\pm 2"},{"math":{"latex":["2"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3724842645,"args":[{"value":"\\pm2"},{"math":{"latex":["\\pm 2"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'plusminus')"]}
+{"kind":"equation","seed":2084311110,"args":[{"value":"x\\cdot y"},{"math":{"latex":["xy"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":443779575,"args":[{"value":"x\\times y"},{"math":{"latex":["yx"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3098215336,"args":[{"value":"\\text{cm}"},{"math":{"latex":["\\text{cm}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1457683801,"args":[{"value":"5\\text{ apples}"},{"math":{"latex":["5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4112119562,"args":[{"value":"5\\%"},{"math":{"latex":["0.05"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2471588027,"args":[{"value":"\\infty"},{"math":{"latex":["\\infty"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":831056492,"args":[{"value":"-\\infty"},{"math":{"latex":["\\infty"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3485492253,"args":[{"value":"\\frac{4x+8}{x^2-4x-12}"},{"math":{"latex":["\\frac{4}{x-6}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1844960718,"args":[{"value":"a_1+a_2"},{"math":{"latex":["a_2+a_1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":204429183,"args":[{"value":"\\log_2 8"},{"math":{"latex":["3"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2858864944,"args":[{"value":"\\log 100"},{"math":{"latex":["2"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1218333409,"args":[{"value":"10^{-3}"},{"math":{"latex":["0.001"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3872769170,"args":[{"value":"1,000"},{"math":{"latex":["1000"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2232237635,"args":[{"value":"3.0"},{"math":{"latex":["3"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":591706100,"args":[{"value":"-(-x)"},{"math":{"latex":["x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3246141861,"args":[{"value":"\\left(x+1\\right)^2"},{"math":{"latex":["x^2+2x+1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1605610326,"args":[{"value":"\\frac{\\frac{1}{2}}{\\frac{3}{4}}"},{"math":{"latex":["\\frac{2}{3}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4260046087,"args":[{"value":"\\$5"},{"math":{"latex":["5"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2619514552,"args":[{"value":"\\theta"},{"math":{"latex":["\\theta"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":978983017,"args":[{"value":"\\alpha+\\beta"},{"math":{"latex":["\\beta+\\alpha"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3633418778,"args":[{"value":"sin(30)"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1992887243,"args":[{"value":"x^{2}y^{2}\\sqrt[4]{y}"},{"math":{"latex":["x^2y^2y^{0.25}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":352355708,"args":[{"value":"(x+1)^{50}"},{"math":{"latex":["(1+x)^{50}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3006791469,"args":[{"value":"2^{x}"},{"math":{"latex":["2^x"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1366259934,"args":[{"value":"e^x"},{"math":{"latex":["\\exp(x)"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4020695695,"args":[{"value":"|x-1|"},{"math":{"latex":["|1-x|"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2380164160,"args":[{"value":"\\left|x\\right|"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":739632625,"args":[{"value":"0.1+0.2"},{"math":{"latex":["0.3"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3394068386,"args":[{"value":"\\frac{1}{3}"},{"math":{"latex":["0.333333333"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1753536851,"args":[{"value":"\\frac{1}{3}"},{"math":{"latex":["0.3333333333333"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":113005316,"args":[{"value":"1e3"},{"math":{"latex":["1000"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2767441077,"args":[{"value":"x!"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":1126909542,"args":[{"value":"\\int x dx"},{"math":{"latex":["\\frac{x^2}{2}"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3781345303,"args":[{"value":"\\sum_{i=1}^{3} i"},{"math":{"latex":["6"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2140813768,"args":[{"value":"\\lim_{x\\to 0} x"},{"math":{"latex":["0"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":500282233,"args":[{"value":"\\sqrt{-1}"},{"math":{"latex":["i"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3154717994,"args":[{"value":"\\sqrt{x-5}+7"},{"math":{"latex":["-\\sqrt{x-5}+7"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1514186459,"args":[{"value":"x^{\\frac{1}{2}}"},{"math":{"latex":["\\sqrt{x}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4168622220,"args":[{"value":"\\frac{x^2-4}{x-2}"},{"math":{"latex":["x+2"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2528090685,"args":[{"value":"2(x+3)"},{"math":{"latex":["2x+6"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":887559150,"args":[{"value":"2\\left(x+3\\right)"},{"math":{"latex":["2x+5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3541994911,"args":[{"value":"\\frac{a}{b}+\\frac{c}{d}"},{"math":{"latex":["\\frac{ad+bc}{bd}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1901463376,"args":[{"value":"x>=2"},{"math":{"latex":["x\\ge2"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":260931841,"args":[{"value":"x≥2"},{"math":{"latex":["x\\ge 2"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2915367602,"args":[{"value":"7\\div 2"},{"math":{"latex":["3.5"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1274836067,"args":[{"value":"7:2"},{"math":{"latex":["3.5"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3929271828,"args":[{"value":"\\sqrt{2}\\cdot\\sqrt{2}"},{"math":{"latex":["2"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2288740293,"args":[{"value":"\\tan x"},{"math":{"latex":["\\frac{\\sin x}{\\cos x}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":648208758,"args":[{"value":"\\sec x"},{"math":{"latex":["\\frac{1}{\\cos x}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3302644519,"args":[{"value":"\\arcsin(1)"},{"math":{"latex":["\\frac{\\pi}{2}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1662112984,"args":[{"value":"\\sin^{-1}(1)"},{"math":{"latex":["\\frac{\\pi}{2}"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":21581449,"args":[{"value":"  x + 1  "},{"math":{"latex":["x+1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2676017210,"args":[{"value":"x\\ +\\ 1"},{"math":{"latex":["x+1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1035485675,"args":[{"value":"\\frac12"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3689921436,"args":[{"value":"\\frac{1}2"},{"math":{"latex":["\\frac{1}{2}"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2049389901,"args":[{"value":"\\left\\{x\\right\\}"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":408858366,"args":[{"value":"\\mathrm{x}"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3063294127,"args":[{"value":"\\operatorname{sin}(x)"},{"math":{"latex":["\\sin(x)"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":1422762592,"args":[{"value":"\\frac{}{}"},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":4077198353,"args":[{"value":"{}"},{"math":{"latex":["0"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2436666818,"args":[{"value":"\\"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":796135283,"args":[{"value":"\\\\"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3450571044,"args":[{"value":"日本語"},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":1810039509,"args":[{"value":"x²"},{"math":{"latex":["x^2"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":169507974,"args":[{"value":"½"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2823943735,"args":[{"value":"x−1"},{"math":{"latex":["x-1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1183412200,"args":[{"value":"2·3"},{"math":{"latex":["6"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3837847961,"args":[{"value":"2×3"},{"math":{"latex":["6"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2197316426,"args":[{"value":"6÷3"},{"math":{"latex":["2"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":556784891,"args":[{"value":"\\sqrt{}"},{"math":{"latex":["0"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3211220652,"args":[{"value":"1/0"},{"math":{"latex":["1/0"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1570689117,"args":[{"value":"0/0"},{"math":{"latex":["0/0"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4225124878,"args":[{"value":"9999999999999999"},{"math":{"latex":["10000000000000000"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2584593343,"args":[{"value":"0.000000000000001"},{"math":{"latex":["0"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":944061808,"args":[{"value":"-0"},{"math":{"latex":["0"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3598497569,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1957966034,"args":[{"value":"1+x"},{"math":{"latex":["1+x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":317434499,"args":[{"value":"2x"},{"math":{"latex":["x+x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2971870260,"args":[{"value":"x+x"},{"math":{"latex":["x+x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1331338725,"args":[{"value":"x^2-1"},{"math":{"latex":["(x-1)(x+1)"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3985774486,"args":[{"value":"(x-1)(x+1)"},{"math":{"latex":["(x-1)(x+1)"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2345242951,"args":[{"value":"x^2-1"},{"math":{"latex":["(x-1)(x+2)"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":704711416,"args":[{"value":"(x-1)(x+2)"},{"math":{"latex":["(x-1)(x+2)"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3359147177,"args":[{"value":"\\frac{1}{2}"},{"math":{"latex":["0.5"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1718615642,"args":[{"value":"0.5"},{"math":{"latex":["0.5"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":78084107,"args":[{"value":"1\\frac{1}{2}"},{"math":{"latex":["1.5"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2732519868,"args":[{"value":"1.5"},{"math":{"latex":["1.5"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1091988333,"args":[{"value":"2\\frac{3}{4}"},{"math":{"latex":["\\frac{11}{4}"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3746424094,"args":[{"value":"\\frac{11}{4}"},{"math":{"latex":["\\frac{11}{4}"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2105892559,"args":[{"value":"1\\dfrac{1}{2}"},{"math":{"latex":["\\frac{3}{2}"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":465361024,"args":[{"value":"\\frac{3}{2}"},{"math":{"latex":["\\frac{3}{2}"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3119796785,"args":[{"value":"12\\frac{1}{2}x"},{"math":{"latex":["12.5x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1479265250,"args":[{"value":"12.5x"},{"math":{"latex":["12.5x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4133701011,"args":[{"value":"3\\frac{x+1}{2}"},{"math":{"latex":["3+\\frac{x+1}{2}"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2493169476,"args":[{"value":"3+\\frac{x+1}{2}"},{"math":{"latex":["3+\\frac{x+1}{2}"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":852637941,"args":[{"value":"3\\frac{x^{2}}{2}"},{"math":{"latex":["3+\\frac{x^2}{2}"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3507073702,"args":[{"value":"3+\\frac{x^2}{2}"},{"math":{"latex":["3+\\frac{x^2}{2}"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1866542167,"args":[{"value":"x=2"},{"math":{"latex":["2=x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":226010632,"args":[{"value":"2=x"},{"math":{"latex":["2=x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2880446393,"args":[{"value":"x=2"},{"math":{"latex":["x=3"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1239914858,"args":[{"value":"x=3"},{"math":{"latex":["x=3"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3894350619,"args":[{"value":"y=2x+1"},{"math":{"latex":["2x-y=-1"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2253819084,"args":[{"value":"2x-y=-1"},{"math":{"latex":["2x-y=-1"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":613287549,"args":[{"value":"y=2x+1"},{"math":{"latex":["y=2x-1"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3267723310,"args":[{"value":"y=2x-1"},{"math":{"latex":["y=2x-1"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1627191775,"args":[{"value":"y<2x"},{"math":{"latex":["2x>y"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4281627536,"args":[{"value":"2x>y"},{"math":{"latex":["2x>y"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2641096001,"args":[{"value":"y<2x"},{"math":{"latex":["y>2x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1000564466,"args":[{"value":"y>2x"},{"math":{"latex":["y>2x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3655000227,"args":[{"value":"x\\le 3"},{"math":{"latex":["3\\ge x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2014468692,"args":[{"value":"3\\ge x"},{"math":{"latex":["3\\ge x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":373937157,"args":[{"value":"x\\leq3"},{"math":{"latex":["x<3"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3028372918,"args":[{"value":"x<3"},{"math":{"latex":["x<3"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1387841383,"args":[{"value":"\\sqrt{x^2}"},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4042277144,"args":[{"value":"x"},{"math":{"latex":["x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2401745609,"args":[{"value":"\\sqrt{x^2}"},{"math":{"latex":["|x|"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":761214074,"args":[{"value":"|x|"},{"math":{"latex":["|x|"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3415649835,"args":[{"value":"\\sin^2 x+\\cos^2 x"},{"math":{"latex":["1"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1775118300,"args":[{"value":"1"},{"math":{"latex":["1"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":134586765,"args":[{"value":"\\ln e"},{"math":{"latex":["1"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2789022526,"args":[{"value":"1"},{"math":{"latex":["1"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1148490991,"args":[{"value":"e^{\\ln x}"},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3802926752,"args":[{"value":"x"},{"math":{"latex":["x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2162395217,"args":[{"value":"\\pi"},{"math":{"latex":["3.14"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":521863682,"args":[{"value":"3.14"},{"math":{"latex":["3.14"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3176299443,"args":[{"value":"\\pi"},{"math":{"latex":["3.141592653589793"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1535767908,"args":[{"value":"3.141592653589793"},{"math":{"latex":["3.141592653589793"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4190203669,"args":[{"value":"x"},{"math":{"latex":["X"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2549672134,"args":[{"value":"X"},{"math":{"latex":["X"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":909140599,"args":[{"value":"x"},{"math":{"latex":["y"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3563576360,"args":[{"value":"y"},{"math":{"latex":["y"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1923044825,"args":[{"value":""},{"math":{"latex":[""]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":282513290,"args":[{"value":""},{"math":{"latex":[""]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2936949051,"args":[{"value":"x"},{"math":{"latex":[""]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1296417516,"args":[{"value":""},{"math":{"latex":[""]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3950853277,"args":[{"value":""},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2310321742,"args":[{"value":"x"},{"math":{"latex":["x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":669790207,"args":[{"value":"x+"},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3324225968,"args":[{"value":"x"},{"math":{"latex":["x"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1683694433,"args":[{"value":"x"},{"math":{"latex":["x+"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":43162898,"args":[{"value":"x+"},{"math":{"latex":["x+"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2697598659,"args":[{"value":"\\frac{x}{0}"},{"math":{"latex":["\\frac{x}{0}"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1057067124,"args":[{"value":"\\frac{x}{0}"},{"math":{"latex":["\\frac{x}{0}"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3711502885,"args":[{"value":"2^{10}"},{"math":{"latex":["1024"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2070971350,"args":[{"value":"1024"},{"math":{"latex":["1024"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":430439815,"args":[{"value":"\\sqrt[3]{27}"},{"math":{"latex":["3"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3084875576,"args":[{"value":"3"},{"math":{"latex":["3"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1444344041,"args":[{"value":"\\pm 2"},{"math":{"latex":["2"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4098779802,"args":[{"value":"2"},{"math":{"latex":["2"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2458248267,"args":[{"value":"\\pm2"},{"math":{"latex":["\\pm 2"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":817716732,"args":[{"value":"\\pm 2"},{"math":{"latex":["\\pm 2"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3472152493,"args":[{"value":"x\\cdot y"},{"math":{"latex":["xy"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1831620958,"args":[{"value":"xy"},{"math":{"latex":["xy"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":191089423,"args":[{"value":"x\\times y"},{"math":{"latex":["yx"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2845525184,"args":[{"value":"yx"},{"math":{"latex":["yx"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1204993649,"args":[{"value":"\\sin(30)"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3859429410,"args":[{"value":"\\sin(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2218897875,"args":[{"value":"\\sin(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":578366340,"args":[{"value":"\\sin(30)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3232802101,"args":[{"value":"\\sin(30)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1592270566,"args":[{"value":"\\sin(30)","meta":{}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4246706327,"args":[{"value":"\\sin(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2606174792,"args":[{"value":"\\sin(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":965643257,"args":[{"value":"\\sin(30)","meta":null},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3620079018,"args":[{"value":"\\sin(30)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1979547483,"args":[{"value":"\\sin(30)","meta":{"other":1}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":339015948,"args":[{"value":"\\cos(60)"},{"math":{"latex":["\\frac{1}{2}"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2993451709,"args":[{"value":"\\cos(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1352920174,"args":[{"value":"\\cos(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4007355935,"args":[{"value":"\\cos(60)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2366824400,"args":[{"value":"\\cos(60)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":726292865,"args":[{"value":"\\cos(60)","meta":{}},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3380728626,"args":[{"value":"\\cos(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\frac{1}{2}"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1740197091,"args":[{"value":"\\cos(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\frac{1}{2}"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":99665556,"args":[{"value":"\\cos(60)","meta":null},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2754101317,"args":[{"value":"\\cos(60)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1113569782,"args":[{"value":"\\cos(60)","meta":{"other":1}},{"math":{"latex":["\\frac{1}{2}"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3768005543,"args":[{"value":"\\tan(45)"},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2127474008,"args":[{"value":"\\tan(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":486942473,"args":[{"value":"\\tan(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3141378234,"args":[{"value":"\\tan(45)","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1500846699,"args":[{"value":"\\tan(45)","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4155282460,"args":[{"value":"\\tan(45)","meta":{}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2514750925,"args":[{"value":"\\tan(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":874219390,"args":[{"value":"\\tan(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3528655151,"args":[{"value":"\\tan(45)","meta":null},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1888123616,"args":[{"value":"\\tan(45)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":247592081,"args":[{"value":"\\tan(45)","meta":{"other":1}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2902027842,"args":[{"value":"sin 90"},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1261496307,"args":[{"value":"sin 90","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3915932068,"args":[{"value":"sin 90","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2275400533,"args":[{"value":"sin 90","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":634868998,"args":[{"value":"sin 90","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3289304759,"args":[{"value":"sin 90","meta":{}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1648773224,"args":[{"value":"sin 90","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":8241689,"args":[{"value":"sin 90","meta":{"angleMode":"degree"}},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2662677450,"args":[{"value":"sin 90","meta":null},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1022145915,"args":[{"value":"sin 90","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3676581676,"args":[{"value":"sin 90","meta":{"other":1}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2036050141,"args":[{"value":"\\sin(1/2)"},{"math":{"latex":["0.00872653549837"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":395518606,"args":[{"value":"\\sin(1/2)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3049954367,"args":[{"value":"\\sin(1/2)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1409422832,"args":[{"value":"\\sin(1/2)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4063858593,"args":[{"value":"\\sin(1/2)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2423327058,"args":[{"value":"\\sin(1/2)","meta":{}},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":782795523,"args":[{"value":"\\sin(1/2)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.00872653549837"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3437231284,"args":[{"value":"\\sin(1/2)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.00872653549837"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1796699749,"args":[{"value":"\\sin(1/2)","meta":null},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":156168214,"args":[{"value":"\\sin(1/2)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2810603975,"args":[{"value":"\\sin(1/2)","meta":{"other":1}},{"math":{"latex":["0.00872653549837"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1170072440,"args":[{"value":"\\cos(180/3)"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3824508201,"args":[{"value":"\\cos(180/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2183976666,"args":[{"value":"\\cos(180/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":543445131,"args":[{"value":"\\cos(180/3)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3197880892,"args":[{"value":"\\cos(180/3)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1557349357,"args":[{"value":"\\cos(180/3)","meta":{}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4211785118,"args":[{"value":"\\cos(180/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2571253583,"args":[{"value":"\\cos(180/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":930722048,"args":[{"value":"\\cos(180/3)","meta":null},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3585157809,"args":[{"value":"\\cos(180/3)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1944626274,"args":[{"value":"\\cos(180/3)","meta":{"other":1}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":304094739,"args":[{"value":"\\sin\\left(30\\right)"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2958530500,"args":[{"value":"\\sin\\left(30\\right)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1317998965,"args":[{"value":"\\sin\\left(30\\right)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3972434726,"args":[{"value":"\\sin\\left(30\\right)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2331903191,"args":[{"value":"\\sin\\left(30\\right)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":691371656,"args":[{"value":"\\sin\\left(30\\right)","meta":{}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3345807417,"args":[{"value":"\\sin\\left(30\\right)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1705275882,"args":[{"value":"\\sin\\left(30\\right)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":64744347,"args":[{"value":"\\sin\\left(30\\right)","meta":null},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2719180108,"args":[{"value":"\\sin\\left(30\\right)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1078648573,"args":[{"value":"\\sin\\left(30\\right)","meta":{"other":1}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3733084334,"args":[{"value":"\\sin(-30)"},{"math":{"latex":["-0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2092552799,"args":[{"value":"\\sin(-30)","meta":{"angleMode":"degree"}},{"math":{"latex":["-0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":452021264,"args":[{"value":"\\sin(-30)","meta":{"angleMode":"degree"}},{"math":{"latex":["-0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3106457025,"args":[{"value":"\\sin(-30)","meta":{"angleMode":"radian"}},{"math":{"latex":["-0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1465925490,"args":[{"value":"\\sin(-30)","meta":{"angleMode":"radian"}},{"math":{"latex":["-0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4120361251,"args":[{"value":"\\sin(-30)","meta":{}},{"math":{"latex":["-0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2479829716,"args":[{"value":"\\sin(-30)","meta":{"angleMode":"degree"}},{"math":{"latex":["-0.5"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":839298181,"args":[{"value":"\\sin(-30)","meta":{"angleMode":"degree"}},{"math":{"latex":["-0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3493733942,"args":[{"value":"\\sin(-30)","meta":null},{"math":{"latex":["-0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1853202407,"args":[{"value":"\\sin(-30)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["-0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":212670872,"args":[{"value":"\\sin(-30)","meta":{"other":1}},{"math":{"latex":["-0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2867106633,"args":[{"value":"\\sin(30.5)"},{"math":{"latex":["\\sin(30.5)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1226575098,"args":[{"value":"\\sin(30.5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3881010859,"args":[{"value":"\\sin(30.5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2240479324,"args":[{"value":"\\sin(30.5)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":599947789,"args":[{"value":"\\sin(30.5)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3254383550,"args":[{"value":"\\sin(30.5)","meta":{}},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1613852015,"args":[{"value":"\\sin(30.5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30.5)"],"meta":{}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4268287776,"args":[{"value":"\\sin(30.5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30.5)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2627756241,"args":[{"value":"\\sin(30.5)","meta":null},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":987224706,"args":[{"value":"\\sin(30.5)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3641660467,"args":[{"value":"\\sin(30.5)","meta":{"other":1}},{"math":{"latex":["\\sin(30.5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2001128932,"args":[{"value":"\\sin(30,5)"},{"math":{"latex":["\\sin(30,5)"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":360597397,"args":[{"value":"\\sin(30,5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3015033158,"args":[{"value":"\\sin(30,5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'getVars')"]}
+{"kind":"equation","seed":1374501623,"args":[{"value":"\\sin(30,5)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":4028937384,"args":[{"value":"\\sin(30,5)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2388405849,"args":[{"value":"\\sin(30,5)","meta":{}},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":747874314,"args":[{"value":"\\sin(30,5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30,5)"],"meta":{}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3402310075,"args":[{"value":"\\sin(30,5)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(30,5)"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":1761778540,"args":[{"value":"\\sin(30,5)","meta":null},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":121247005,"args":[{"value":"\\sin(30,5)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2775682766,"args":[{"value":"\\sin(30,5)","meta":{"other":1}},{"math":{"latex":["\\sin(30,5)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":1135151231,"args":[{"value":"\\cos(360/2/3)"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3789586992,"args":[{"value":"\\cos(360/2/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2149055457,"args":[{"value":"\\cos(360/2/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":508523922,"args":[{"value":"\\cos(360/2/3)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3162959683,"args":[{"value":"\\cos(360/2/3)","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1522428148,"args":[{"value":"\\cos(360/2/3)","meta":{}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4176863909,"args":[{"value":"\\cos(360/2/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2536332374,"args":[{"value":"\\cos(360/2/3)","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":895800839,"args":[{"value":"\\cos(360/2/3)","meta":null},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3550236600,"args":[{"value":"\\cos(360/2/3)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1909705065,"args":[{"value":"\\cos(360/2/3)","meta":{"other":1}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":269173530,"args":[{"value":"\\arctan(1)"},{"math":{"latex":["45"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2923609291,"args":[{"value":"\\arctan(1)","meta":{"angleMode":"degree"}},{"math":{"latex":["45"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1283077756,"args":[{"value":"\\arctan(1)","meta":{"angleMode":"degree"}},{"math":{"latex":["45"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3937513517,"args":[{"value":"\\arctan(1)","meta":{"angleMode":"radian"}},{"math":{"latex":["45"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2296981982,"args":[{"value":"\\arctan(1)","meta":{"angleMode":"radian"}},{"math":{"latex":["45"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":656450447,"args":[{"value":"\\arctan(1)","meta":{}},{"math":{"latex":["45"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3310886208,"args":[{"value":"\\arctan(1)","meta":{"angleMode":"degree"}},{"math":{"latex":["45"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1670354673,"args":[{"value":"\\arctan(1)","meta":{"angleMode":"degree"}},{"math":{"latex":["45"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":29823138,"args":[{"value":"\\arctan(1)","meta":null},{"math":{"latex":["45"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2684258899,"args":[{"value":"\\arctan(1)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["45"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1043727364,"args":[{"value":"\\arctan(1)","meta":{"other":1}},{"math":{"latex":["45"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3698163125,"args":[{"value":"\\sin(x)"},{"math":{"latex":["\\sin(x)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2057631590,"args":[{"value":"\\sin(x)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":417100055,"args":[{"value":"\\sin(x)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3071535816,"args":[{"value":"\\sin(x)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1431004281,"args":[{"value":"\\sin(x)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4085440042,"args":[{"value":"\\sin(x)","meta":{}},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2444908507,"args":[{"value":"\\sin(x)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(x)"],"meta":{}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":804376972,"args":[{"value":"\\sin(x)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(x)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3458812733,"args":[{"value":"\\sin(x)","meta":null},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1818281198,"args":[{"value":"\\sin(x)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":177749663,"args":[{"value":"\\sin(x)","meta":{"other":1}},{"math":{"latex":["\\sin(x)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2832185424,"args":[{"value":"2\\sin(30)\\cos(30)"},{"math":{"latex":["\\sin(60)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1191653889,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3846089650,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2205558115,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":565026580,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3219462341,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{}},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1578930806,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(60)"],"meta":{}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4233366567,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\sin(60)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2592835032,"args":[{"value":"2\\sin(30)\\cos(30)","meta":null},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":952303497,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3606739258,"args":[{"value":"2\\sin(30)\\cos(30)","meta":{"other":1}},{"math":{"latex":["\\sin(60)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1966207723,"args":[{"value":"\\sec(60)"},{"math":{"latex":["2"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":325676188,"args":[{"value":"\\sec(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["2"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2980111949,"args":[{"value":"\\sec(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["2"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1339580414,"args":[{"value":"\\sec(60)","meta":{"angleMode":"radian"}},{"math":{"latex":["2"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3994016175,"args":[{"value":"\\sec(60)","meta":{"angleMode":"radian"}},{"math":{"latex":["2"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2353484640,"args":[{"value":"\\sec(60)","meta":{}},{"math":{"latex":["2"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":712953105,"args":[{"value":"\\sec(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["2"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3367388866,"args":[{"value":"\\sec(60)","meta":{"angleMode":"degree"}},{"math":{"latex":["2"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1726857331,"args":[{"value":"\\sec(60)","meta":null},{"math":{"latex":["2"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":86325796,"args":[{"value":"\\sec(60)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["2"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2740761557,"args":[{"value":"\\sec(60)","meta":{"other":1}},{"math":{"latex":["2"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1100230022,"args":[{"value":"\\csc(30)+\\cot(45)"},{"math":{"latex":["3"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3754665783,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["3"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2114134248,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["3"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":473602713,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"angleMode":"radian"}},{"math":{"latex":["3"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3128038474,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"angleMode":"radian"}},{"math":{"latex":["3"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1487506939,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{}},{"math":{"latex":["3"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4141942700,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["3"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2501411165,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"angleMode":"degree"}},{"math":{"latex":["3"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":860879630,"args":[{"value":"\\csc(30)+\\cot(45)","meta":null},{"math":{"latex":["3"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3515315391,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["3"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1874783856,"args":[{"value":"\\csc(30)+\\cot(45)","meta":{"other":1}},{"math":{"latex":["3"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":234252321,"args":[{"value":"\\sin((30))"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2888688082,"args":[{"value":"\\sin((30))","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1248156547,"args":[{"value":"\\sin((30))","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3902592308,"args":[{"value":"\\sin((30))","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2262060773,"args":[{"value":"\\sin((30))","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":621529238,"args":[{"value":"\\sin((30))","meta":{}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3275964999,"args":[{"value":"\\sin((30))","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1635433464,"args":[{"value":"\\sin((30))","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4289869225,"args":[{"value":"\\sin((30))","meta":null},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2649337690,"args":[{"value":"\\sin((30))","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1008806155,"args":[{"value":"\\sin((30))","meta":{"other":1}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3663241916,"args":[{"value":"\\sin 30^{\\circ}"},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2022710381,"args":[{"value":"\\sin 30^{\\circ}","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":382178846,"args":[{"value":"\\sin 30^{\\circ}","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3036614607,"args":[{"value":"\\sin 30^{\\circ}","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":1396083072,"args":[{"value":"\\sin 30^{\\circ}","meta":{"angleMode":"radian"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":4050518833,"args":[{"value":"\\sin 30^{\\circ}","meta":{}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2409987298,"args":[{"value":"\\sin 30^{\\circ}","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"],"meta":{}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":769455763,"args":[{"value":"\\sin 30^{\\circ}","meta":{"angleMode":"degree"}},{"math":{"latex":["0.5"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":3423891524,"args":[{"value":"\\sin 30^{\\circ}","meta":null},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":1783359989,"args":[{"value":"\\sin 30^{\\circ}","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":142828454,"args":[{"value":"\\sin 30^{\\circ}","meta":{"other":1}},{"math":{"latex":["0.5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"equation","seed":2797264215,"args":[{"value":"\\sin(1/0)"},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1156732680,"args":[{"value":"\\sin(1/0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3811168441,"args":[{"value":"\\sin(1/0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2170636906,"args":[{"value":"\\sin(1/0)","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":530105371,"args":[{"value":"\\sin(1/0)","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3184541132,"args":[{"value":"\\sin(1/0)","meta":{}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1544009597,"args":[{"value":"\\sin(1/0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4198445358,"args":[{"value":"\\sin(1/0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2557913823,"args":[{"value":"\\sin(1/0)","meta":null},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":917382288,"args":[{"value":"\\sin(1/0)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3571818049,"args":[{"value":"\\sin(1/0)","meta":{"other":1}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1931286514,"args":[{"value":"\\cos(0)"},{"math":{"latex":["1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":290754979,"args":[{"value":"\\cos(0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2945190740,"args":[{"value":"\\cos(0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1304659205,"args":[{"value":"\\cos(0)","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3959094966,"args":[{"value":"\\cos(0)","meta":{"angleMode":"radian"}},{"math":{"latex":["1"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2318563431,"args":[{"value":"\\cos(0)","meta":{}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":678031896,"args":[{"value":"\\cos(0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"],"meta":{}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3332467657,"args":[{"value":"\\cos(0)","meta":{"angleMode":"degree"}},{"math":{"latex":["1"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1691936122,"args":[{"value":"\\cos(0)","meta":null},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":51404587,"args":[{"value":"\\cos(0)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2705840348,"args":[{"value":"\\cos(0)","meta":{"other":1}},{"math":{"latex":["1"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1065308813,"args":[{"value":"\\sin(180)"},{"math":{"latex":["0"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3719744574,"args":[{"value":"\\sin(180)","meta":{"angleMode":"degree"}},{"math":{"latex":["0"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2079213039,"args":[{"value":"\\sin(180)","meta":{"angleMode":"degree"}},{"math":{"latex":["0"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":438681504,"args":[{"value":"\\sin(180)","meta":{"angleMode":"radian"}},{"math":{"latex":["0"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3093117265,"args":[{"value":"\\sin(180)","meta":{"angleMode":"radian"}},{"math":{"latex":["0"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1452585730,"args":[{"value":"\\sin(180)","meta":{}},{"math":{"latex":["0"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4107021491,"args":[{"value":"\\sin(180)","meta":{"angleMode":"degree"}},{"math":{"latex":["0"],"meta":{}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2466489956,"args":[{"value":"\\sin(180)","meta":{"angleMode":"degree"}},{"math":{"latex":["0"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":825958421,"args":[{"value":"\\sin(180)","meta":null},{"math":{"latex":["0"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3480394182,"args":[{"value":"\\sin(180)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["0"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1839862647,"args":[{"value":"\\sin(180)","meta":{"other":1}},{"math":{"latex":["0"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":199331112,"args":[{"value":"\\tan(90)"},{"math":{"latex":["\\tan(90)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2853766873,"args":[{"value":"\\tan(90)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1213235338,"args":[{"value":"\\tan(90)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3867671099,"args":[{"value":"\\tan(90)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2227139564,"args":[{"value":"\\tan(90)","meta":{"angleMode":"radian"}},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"radian"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":586608029,"args":[{"value":"\\tan(90)","meta":{}},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3241043790,"args":[{"value":"\\tan(90)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\tan(90)"],"meta":{}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1600512255,"args":[{"value":"\\tan(90)","meta":{"angleMode":"degree"}},{"math":{"latex":["\\tan(90)"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4254948016,"args":[{"value":"\\tan(90)","meta":null},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2614416481,"args":[{"value":"\\tan(90)","meta":{"angleMode":"DEGREE"}},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":973884946,"args":[{"value":"\\tan(90)","meta":{"other":1}},{"math":{"latex":["\\tan(90)"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3628320707,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},{"$u":1}],"correct":true,"errors":[]}
+{"kind":"equation","seed":1987789172,"args":[{"value":"x+1"},{"math":{"latex":["x+1"]}},{"$u":1}],"correct":true,"errors":[]}
+{"kind":"equation","seed":347257637,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},null],"correct":false,"errors":[]}
+{"kind":"equation","seed":3001693398,"args":[{"value":"x+1"},{"math":{"latex":["x+1"]}},null],"correct":false,"errors":[]}
+{"kind":"equation","seed":1361161863,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},"other"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4015597624,"args":[{"value":"x+1"},{"math":{"latex":["x+1"]}},"other"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2375066089,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},""],"correct":false,"errors":[]}
+{"kind":"equation","seed":734534554,"args":[{"value":"x+1"},{"math":{"latex":["x+1"]}},""],"correct":false,"errors":[]}
+{"kind":"equation","seed":3388970315,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},"EQUIVALENCE"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1748438780,"args":[{"value":"x+1"},{"math":{"latex":["x+1"]}},"EQUIVALENCE"],"correct":false,"errors":[]}
+{"kind":"equation","seed":107907245,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},5],"correct":false,"errors":[]}
+{"kind":"equation","seed":2762343006,"args":[{"value":"x+1"},{"math":{"latex":["x+1"]}},5],"correct":false,"errors":[]}
+{"kind":"equation","seed":1121811471,"args":[{"value":"x+1"},{"math":{"latex":["1+x"]}},true],"correct":false,"errors":[]}
+{"kind":"equation","seed":3776247232,"args":[{"value":"x+1"},{"math":{"latex":["x+1"]}},true],"correct":false,"errors":[]}
+{"kind":"equation","seed":2135715697,"args":[{"$u":1},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":495184162,"args":[{"$u":1},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3149619923,"args":[null,{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1509088388,"args":[null,{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4163524149,"args":[{},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2522992614,"args":[{},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":882461079,"args":[{"value":5},{"math":{"latex":["5"]}},"equivalence"],"correct":false,"errors":["latex.replace is not a function"]}
+{"kind":"equation","seed":3536896840,"args":[{"value":5},{"math":{"latex":["5"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1896365305,"args":[{"value":null},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of null (reading 'replace')"]}
+{"kind":"equation","seed":255833770,"args":[{"value":null},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2910269531,"args":[{"value":["x"]},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["latex.replace is not a function"]}
+{"kind":"equation","seed":1269737996,"args":[{"value":["x"]},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3924173757,"args":[{"value":{"a":1}},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["latex.replace is not a function"]}
+{"kind":"equation","seed":2283642222,"args":[{"value":{"a":1}},{"math":{"latex":["x"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":643110687,"args":[{"value":true},{"math":{"latex":["1"]}},"equivalence"],"correct":false,"errors":["latex.replace is not a function"]}
+{"kind":"equation","seed":3297546448,"args":[{"value":true},{"math":{"latex":["1"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1657014913,"args":[{"value":0},{"math":{"latex":["0"]}},"equivalence"],"correct":false,"errors":["latex.replace is not a function"]}
+{"kind":"equation","seed":16483378,"args":[{"value":0},{"math":{"latex":["0"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2670919139,"args":[{"value":"x"},{},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1030387604,"args":[{"value":"x"},{},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3684823365,"args":[{"value":"x"},null,"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2044291830,"args":[{"value":"x"},null,"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":403760295,"args":[{"value":"x"},{"$u":1},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3058196056,"args":[{"value":"x"},{"$u":1},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1417664521,"args":[{"value":"x"},{"math":{}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":4072100282,"args":[{"value":"x"},{"math":{}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2431568747,"args":[{"value":"x"},{"math":{"latex":[]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":791037212,"args":[{"value":"x"},{"math":{"latex":[]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3445472973,"args":[{"value":"x"},{"math":{"latex":[null]}},"equivalence"],"correct":false,"errors":["Cannot read properties of null (reading 'replace')"]}
+{"kind":"equation","seed":1804941438,"args":[{"value":"x"},{"math":{"latex":[null]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":164409903,"args":[{"value":"x"},{"math":{"latex":[5]}},"equivalence"],"correct":false,"errors":["latex.replace is not a function"]}
+{"kind":"equation","seed":2818845664,"args":[{"value":"x"},{"math":{"latex":[5]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":1178314129,"args":[{"value":"x"},{"math":{"latex":["x","y"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3832749890,"args":[{"value":"x"},{"math":{"latex":["x","y"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2192218355,"args":[{"value":"y"},{"math":{"latex":["x","y"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":551686820,"args":[{"value":"y"},{"math":{"latex":["x","y"]}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3206122581,"args":[{"value":"x"},{"math":{"latex":{"0":"x"}}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1565591046,"args":[{"value":"x"},{"math":{"latex":{"0":"x"}}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4220026807,"args":[{"value":"x"},{"math":null},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2579495272,"args":[{"value":"x"},{"math":null},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":938963737,"args":[{"value":""},{"math":{"latex":[""]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3593399498,"args":[{"value":""},{"math":{"latex":[""]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1952867963,"args":[{"value":5,"meta":{"angleMode":"degree"}},{"math":{"latex":["5"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["input.replace is not a function"]}
+{"kind":"equation","seed":312336428,"args":[{"value":5,"meta":{"angleMode":"degree"}},{"math":{"latex":["5"],"meta":{"angleMode":"degree"}}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2966772189,"args":[{"value":null,"meta":{"angleMode":"degree"}},{"math":{"latex":["x"],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["Cannot read properties of null (reading 'replace')"]}
+{"kind":"equation","seed":1326240654,"args":[{"value":null,"meta":{"angleMode":"degree"}},{"math":{"latex":["x"],"meta":{"angleMode":"degree"}}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":3980676415,"args":[{"value":"\\sin(30)","meta":{"angleMode":"degree"}},{"math":{"latex":[5],"meta":{"angleMode":"degree"}}},"equivalence"],"correct":false,"errors":["input.replace is not a function"]}
+{"kind":"equation","seed":2340144880,"args":[{"value":"\\sin(30)","meta":{"angleMode":"degree"}},{"math":{"latex":[5],"meta":{"angleMode":"degree"}}},"exact"],"correct":false,"errors":[]}
+{"kind":"equation","seed":699613345,"args":[{"value":"x","meta":"degree"},{"math":{"latex":["x"],"meta":"degree"}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3354049106,"args":[{"value":"x","meta":"degree"},{"math":{"latex":["x"],"meta":"degree"}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1713517571,"args":[{"value":"x","meta":["degree"]},{"math":{"latex":["x"],"meta":["degree"]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":72986036,"args":[{"value":"x","meta":["degree"]},{"math":{"latex":["x"],"meta":["degree"]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2727421797,"args":[{"value":"x","meta":5},{"math":{"latex":["x"],"meta":5}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1086890262,"args":[{"value":"x","meta":5},{"math":{"latex":["x"],"meta":5}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3741326023,"args":[{"$u":1},{"$u":1},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2100794488,"args":[{"$u":1},{"$u":1},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":460262953,"args":[{"$u":1},{},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3114698714,"args":[{"$u":1},{},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":1474167179,"args":[{"value":{"$u":1}},{"math":{"latex":[""]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":4128602940,"args":[{"value":{"$u":1}},{"math":{"latex":[""]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":2488071405,"args":[{"value":""},{"math":{"latex":[""]}},"equivalence"],"correct":true,"errors":[]}
+{"kind":"equation","seed":847539870,"args":[{"value":""},{"math":{"latex":[""]}},"exact"],"correct":true,"errors":[]}
+{"kind":"equation","seed":3501975631,"args":[{"value":"x"},{"math":{"latex":"xyz"}},"equivalence"],"unsupported":true,"correct":true,"errors":[]}
+{"kind":"equation","seed":1861444096,"args":["x",{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":220912561,"args":[["x"],{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":[]}
+{"kind":"equation","seed":2875348322,"args":[{"value":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx+","meta":null},{"math":{"latex":["x"]}},"equivalence"],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":1234816787,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=2x+1"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=1+2x","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3889252548,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=2x+1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=1+2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2248721013,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=2x+1"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x-1","plotId":"p1"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":608189478,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=2x+1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x-1","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3262625239,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=2x+1"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"2x-y=-1","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1622093704,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=2x+1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"2x-y=-1","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":4276529465,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"x=3"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"x=3","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2635997930,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"x=3"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"x=3","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":995466395,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=\\frac{1}{2}x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=0.5x","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3649902156,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=\\frac{1}{2}x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=0.5x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2009370621,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=2x+"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x","plotId":"p1"}],"settings":{}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":368839086,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=2x+"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":3023274847,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=2x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x+","plotId":"p1"}],"settings":{}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'getVars')"]}
+{"kind":"graphing","seed":1382743312,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=2x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x+","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'getVars')"]}
+{"kind":"graphing","seed":4037179073,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":""}]}],["p1"],{"graphs":[{"type":"Linear","equation":"","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2396647538,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":""}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":756116003,"args":[[{"type":"PlotObject","value":[{"type":"Quadratic","equation":"y=x^2-1"}]}],["p1"],{"graphs":[{"type":"Quadratic","equation":"y=(x-1)(x+1)","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3410551764,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Quadratic","equation":"y=x^2-1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Quadratic","equation":"y=(x-1)(x+1)","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1770020229,"args":[[{"type":"PlotObject","value":[{"type":"Quadratic","equation":"y=x^2"}]}],["p1"],{"graphs":[{"type":"Quadratic","equation":"y=x^2+1","plotId":"p1"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":129488694,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Quadratic","equation":"y=x^2"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Quadratic","equation":"y=x^2+1","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2783924455,"args":[[{"type":"PlotObject","value":[{"type":"Quadratic","equation":"y=-2(x-1)^2+3"}]}],["p1"],{"graphs":[{"type":"Quadratic","equation":"y=-2x^2+4x+1","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1143392920,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Quadratic","equation":"y=-2(x-1)^2+3"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Quadratic","equation":"y=-2x^2+4x+1","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3797828681,"args":[[{"type":"PlotObject","value":[{"type":"Exponential","equation":"y=2^x"}]}],["p1"],{"graphs":[{"type":"Exponential","equation":"y=2^{x}","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2157297146,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Exponential","equation":"y=2^x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Exponential","equation":"y=2^{x}","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":516765611,"args":[[{"type":"PlotObject","value":[{"type":"Exponential","equation":"y=3\\cdot2^x"}]}],["p1"],{"graphs":[{"type":"Exponential","equation":"y=2^x\\cdot3","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3171201372,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Exponential","equation":"y=3\\cdot2^x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Exponential","equation":"y=2^x\\cdot3","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1530669837,"args":[[{"type":"PlotObject","value":[{"type":"Exponential","equation":"y=e^x"}]}],["p1"],{"graphs":[{"type":"Exponential","equation":"y=2^x","plotId":"p1"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":4185105598,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Exponential","equation":"y=e^x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Exponential","equation":"y=2^x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2544574063,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y<2x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y>2x","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":904042528,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y>2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3558478289,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y<2x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y<=2x","plotId":"p1"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1917946754,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y<=2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":277415219,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y≤2x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y<=2x","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2931850980,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y≤2x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y<=2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1291319445,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y≥2x+1"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y>=1+2x","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3945755206,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y≥2x+1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y>=1+2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2305223671,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y>2x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x","plotId":"p1"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":664692136,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y>2x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3319127897,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y>=2x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1678596362,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y>=2x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=2x","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":38064827,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"2x+3y<6"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"3y+2x<6","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2692500588,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"2x+3y<6"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"3y+2x<6","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1051969053,"args":[[{"type":"PlotObject","value":[{"type":"Circle","equation":"x^2+y^2=1"}]}],["p1"],{"graphs":[{"type":"Circle","equation":"x^2+y^2=1","plotId":"p1"}],"settings":{}}],"correct":false,"errors":["Unknown plot type Circle"]}
+{"kind":"graphing","seed":3706404814,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Circle","equation":"x^2+y^2=1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Circle","equation":"x^2+y^2=1","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":["Unknown plot type Circle"]}
+{"kind":"graphing","seed":2065873279,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=2x"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"Y=2X","plotId":"p1"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":425341744,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=2x"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"Y=2X","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3079777505,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=mx+b"}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=b+mx","plotId":"p1"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1439245970,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y=mx+b"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p1"],{"graphs":[{"type":"Linear","equation":"y=b+mx","plotId":"p1"}],"settings":{"graphData":{"hasInequality":false}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":4093681731,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"},{"type":"Linear","equation":"y=2x"}]}],["a","b"],{"graphs":[{"type":"Linear","equation":"y=2x","plotId":"a"},{"type":"Linear","equation":"y=x","plotId":"b"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2453150196,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"},{"type":"Linear","equation":"y=x"}]}],["a","b"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"},{"type":"Linear","equation":"y=x","plotId":"b"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":812618661,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"},{"type":"Linear","equation":"y=x"}]}],["a","b"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"},{"type":"Linear","equation":"y=2x","plotId":"b"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3467054422,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["a","b"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"},{"type":"Linear","equation":"y=2x","plotId":"b"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1826522887,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"},{"type":"Linear","equation":"y=2x","plotId":"b"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":185991352,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["b"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"},{"type":"Linear","equation":"y=2x","plotId":"b"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2840427113,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],[],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1199895578,"args":[[{"type":"PlotObject","value":[]}],[],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3854331339,"args":[[{"type":"PlotObject","value":[]}],[],{"graphs":[],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2213799804,"args":[[{"type":"PlotObject","value":[]}],[],{}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":573268269,"args":[[{"type":"PlotObject","value":[]}],[],{"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3227704030,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"graphs":[{"type":"Quadratic","equation":"y=x","plotId":"a"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1587172495,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x","config":{"lineStyle":"dashed"}}]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":4241608256,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x","config":{"lineStyle":"dashed"}}]}],["a"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"a"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2601076721,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y<x","config":{"lineStyle":"solid"}}]}],["a"],{"graphs":[{"type":"Linear","equation":"y<=x","plotId":"a"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":960545186,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y<x","config":{"lineStyle":""}}]}],["a"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"a"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3614980947,"args":[[{"value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1974449412,"args":[[{"type":"","value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":333917877,"args":[[{"type":"Other","value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"extractDetailsFromGraphResponse: Unhandled answerType","errors":[]}
+{"kind":"graphing","seed":2988353638,"args":[[],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'value')","errors":[]}
+{"kind":"graphing","seed":1347822103,"args":[[null],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of null (reading 'value')","errors":[]}
+{"kind":"graphing","seed":4002257864,"args":[[{"type":"PlotObject"}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'length')","errors":[]}
+{"kind":"graphing","seed":2361726329,"args":[[{"type":"PlotObject","value":null}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of null (reading 'length')","errors":[]}
+{"kind":"graphing","seed":721194794,"args":[[{"type":"GraphicalObject","value":[]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'plots')","errors":[]}
+{"kind":"graphing","seed":3375630555,"args":[[{"type":"GraphicalObject","value":null}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of null (reading '0')","errors":[]}
+{"kind":"graphing","seed":1735099020,"args":[[{"type":"GraphicalObject","value":[{}]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'length')","errors":[]}
+{"kind":"graphing","seed":94567485,"args":[[{"type":"PlotObject","value":[{"type":"Linear"}]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'replace')","errors":[]}
+{"kind":"graphing","seed":2749003246,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"graphs":[{"type":"Linear","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'replace')","errors":[]}
+{"kind":"graphing","seed":1108471711,"args":[[{"type":"PlotObject","value":[null]}],["a"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"thrown":"Cannot read properties of null (reading 'type')","errors":[]}
+{"kind":"graphing","seed":3762907472,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"graphs":[null],"settings":{}}],"thrown":"Cannot read properties of null (reading 'plotId')","errors":[]}
+{"kind":"graphing","seed":2122375937,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],[1],{"graphs":[{"type":"Linear","equation":"y=x","plotId":1}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":481844402,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["1"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":1}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3136280163,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],["a"],{"$u":1}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1495748628,"args":[[{"type":"PlotObject","value":[]}],["a"],{"$u":1}],"thrown":"Cannot read properties of undefined (reading 'settings')","errors":[]}
+{"kind":"graphing","seed":4150184389,"args":[[{"type":"PlotObject","value":[]}],["a"],null],"thrown":"Cannot read properties of null (reading 'settings')","errors":[]}
+{"kind":"graphing","seed":2509652854,"args":[{"$u":1},["a"],{"graphs":[],"settings":{}}],"thrown":"Cannot read properties of undefined (reading '0')","errors":[]}
+{"kind":"graphing","seed":869121319,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y=x"}]}],"a",{"graphs":[{"type":"Linear","equation":"y=x","plotId":"a"}],"settings":{}}],"unsupported":true,"correct":true,"errors":[]}
+{"kind":"graphing","seed":3523557080,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}},{"loc":{"x":3,"y":4}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":3,"y":4}},{"loc":{"x":1,"y":2}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1883025545,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2.05}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":242494010,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2.1}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2896929771,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2.1004}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1256398236,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2.1005}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3910833997,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2.2}}]},"plotId":"p"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2270302462,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}},{"loc":{"x":1,"y":1}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":1}},{"loc":{"x":1,"y":2}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":629770927,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}},{"loc":{"x":3,"y":4}}]},"plotId":"p"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3284206688,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1643675153,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":0,"y":0}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":0.07,"y":0.07}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3143618,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":0,"y":0}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":0.08,"y":0.08}}]},"plotId":"p"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2657579379,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1e+21,"y":0}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":0,"y":0}}]},"plotId":"p"}],"settings":{}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1017047844,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":-1,"y":-1}},{"loc":{"x":-1,"y":-2}},{"loc":{"x":0,"y":5}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":0,"y":5}},{"loc":{"x":-1,"y":-2}},{"loc":{"x":-1,"y":-1}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3671483605,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":"1","y":"2"}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2030952070,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":null}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":0}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":390420535,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":0.1,"y":0.2}}]}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":0.10000000000000003,"y":0.2}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3044856296,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}}]}],["p"],{"graphs":[{"type":"Points","plotId":"p","data":{"points":[{}]}}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'x')","errors":[]}
+{"kind":"graphing","seed":1404324761,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{}}]}],["p"],{"graphs":[{"type":"Points","plotId":"p","data":{}}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":4058760522,"args":[[{"type":"PlotObject","value":[{"type":"Points"}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]},"plotId":"p"}],"settings":{}}],"thrown":"Cannot read properties of undefined (reading 'points')","errors":[]}
+{"kind":"graphing","seed":2418228987,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":{"b":{"loc":{"x":2,"y":2}},"a":{"loc":{"x":1,"y":1}}}}}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":1}},{"loc":{"x":2,"y":2}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":777697452,"args":[[{"type":"PlotObject","value":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]}},{"type":"Linear","equation":"y=x"}]}],["p","q"],{"graphs":[{"type":"Linear","equation":"y=x","plotId":"q"},{"type":"Points","data":{"points":[{"loc":{"x":1,"y":2}}]},"plotId":"p"}],"settings":{}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3432133213,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x+1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2x+1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1791601678,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x+1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":5}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2x+1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":151070143,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x+1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}},{"loc":{"x":0,"y":5}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2x+1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2805505904,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x+1"}],"inequalityRegionPoints":[]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2x+1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1164974369,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x+1"}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2x+1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3819410130,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y>x^2"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y>x^2","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2178878595,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y>x^2"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y>x^2","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":538347060,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"2x+3y<=6"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":2}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"2x+3y<=6","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3192782821,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"2x+3y<=6"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":2.5}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"2x+3y<=6","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1552251286,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y≥-x"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":-1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y≥-x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":4206687047,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y≤-x"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y≤-x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2566155512,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y>=2x"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":2}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y>=2x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":925623977,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y>2x"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":2}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y>2x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3580059738,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<\\frac{1}{2}x"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<\\frac{1}{2}x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1939528203,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x/2"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x/2","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":298996668,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y < 2 x - 1"}],"inequalityRegionPoints":[{"loc":{"x":3,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y < 2 x - 1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2953432429,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2(x-1)"}],"inequalityRegionPoints":[{"loc":{"x":3,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2(x-1)","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1312900894,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<-x^2+4"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<-x^2+4","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3967336655,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2^x"}],"inequalityRegionPoints":[{"loc":{"x":3,"y":7}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2^x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2326805120,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2^x"}],"inequalityRegionPoints":[{"loc":{"x":3,"y":9}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2^x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":686273585,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"x>1"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"x>1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3340709346,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"x>1"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"x>1","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":1700177811,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<abs(x)"}],"inequalityRegionPoints":[{"loc":{"x":-3,"y":2}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<abs(x)","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"unsupported":true,"correct":true,"errors":[]}
+{"kind":"graphing","seed":59646276,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<sqrt(x)"}],"inequalityRegionPoints":[{"loc":{"x":4,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<sqrt(x)","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"unsupported":true,"correct":true,"errors":[]}
+{"kind":"graphing","seed":2714082037,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y!=x"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":2}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y!=x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":1073550502,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y==x"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y==x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":3727986263,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<2x+"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<2x+","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":2087454728,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":""}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":446923193,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<1e2"}],"inequalityRegionPoints":[{"loc":{"x":0,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<1e2","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3101358954,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<0.5x"}],"inequalityRegionPoints":[{"loc":{"x":4,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<0.5x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1460827419,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<.5x"}],"inequalityRegionPoints":[{"loc":{"x":4,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<.5x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":4115263180,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x y"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":3}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x y","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2474731645,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"-y<x"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"-y<x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":834200110,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<3x%2"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<3x%2","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":3488635871,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x^2^2"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":15}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x^2^2","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1848104336,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<-x^2"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":-5}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<-x^2","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":207572801,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"(y)<(x)"}],"inequalityRegionPoints":[{"loc":{"x":1,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"(y)<(x)","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2862008562,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x<3"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":1}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x<3","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":["Cannot read properties of undefined (reading 'sameVars')"]}
+{"kind":"graphing","seed":1221477027,"args":[[{"type":"PlotObject","value":[{"type":"Linear","equation":"y<x"}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":3875912788,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x"},{"type":"Linear","equation":"y>-x"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":0}}]}]}],["p","q"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"p"},{"type":"Linear","equation":"y>-x","plotId":"q"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":2235381253,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x"},{"type":"Linear","equation":"y>-x"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":0}},{"loc":{"x":-2,"y":0}}]}]}],["p","q"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"p"},{"type":"Linear","equation":"y>-x","plotId":"q"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":594849718,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"p"}],"settings":{"graphData":{"hasInequality":1}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":3249285479,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x"}],"inequalityRegionPoints":[{"loc":{"x":2,"y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"p"}],"settings":{"graphData":{"hasInequality":0}}}],"correct":true,"errors":[]}
+{"kind":"graphing","seed":1608753944,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x"}],"inequalityRegionPoints":[{"loc":{"x":"2","y":0}}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"unsupported":true,"correct":true,"errors":[]}
+{"kind":"graphing","seed":4263189705,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Linear","equation":"y<x"}],"inequalityRegionPoints":[{}]}]}],["p"],{"graphs":[{"type":"Linear","equation":"y<x","plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
+{"kind":"graphing","seed":2622658170,"args":[[{"type":"GraphicalObject","value":[{"plots":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":1}}]}}],"inequalityRegionPoints":[{"loc":{"x":1,"y":1}}]}]}],["p"],{"graphs":[{"type":"Points","data":{"points":[{"loc":{"x":1,"y":1}}]},"plotId":"p"}],"settings":{"graphData":{"hasInequality":true}}}],"correct":false,"errors":[]}
