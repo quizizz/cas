@@ -24,6 +24,10 @@ jobs:
         run: go test -count=1 ./...
       - name: go test -race
         run: go test -race -count=1 -run 'Concurrent|TimeLimit' ./...
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: tools/parity/go.mod
+          cache-dependency-path: tools/parity/go.sum
       - name: parity tool
         working-directory: tools/parity
         run: go vet ./... && go build ./...
