@@ -431,7 +431,7 @@ func TestConcurrentEvaluation(t *testing.T) {
 			defer group.Done()
 			for step := range items {
 				item := items[(step*7+offset*131)%len(items)]
-				_, err := runCase(Evaluator{}, item.kind, item.args)
+				_, err := runCase(Evaluator{TimeLimit: time.Minute}, item.kind, item.args)
 				if failure, ok := err.(*Error); ok && failure.Kind != Thrown {
 					select {
 					case failures <- failure.Error():
