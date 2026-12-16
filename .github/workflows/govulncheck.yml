@@ -1,0 +1,37 @@
+name: Go vulnerability scan
+
+on:
+  pull_request:
+  merge_group:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  library:
+    uses: quizizz/launchpad/.github/workflows/shared-govulncheck.yml@c509ee572e85131adf5f9d7dcba533f1651d4aed
+    with:
+      go-version: '1.27.5'
+
+  parity:
+    uses: quizizz/launchpad/.github/workflows/shared-govulncheck.yml@c509ee572e85131adf5f9d7dcba533f1651d4aed
+    with:
+      module-directory: tools/parity
+      go-version: '1.27.5'
+
+  source-gate:
+    name: govulncheck / scan
+    if: always()
+    needs: [library, parity]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Require a successful source scan for every module
+        env:
+          LIBRARY_RESULT: ${{ needs.library.result }}
+          PARITY_RESULT: ${{ needs.parity.result }}
+        run: |
+          test "$LIBRARY_RESULT" = success
+          test "$PARITY_RESULT" = success
